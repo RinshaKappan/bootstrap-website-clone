@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+:root{
+    --text-color:#828282
+}
+.all-content{
+    background: white;
+    padding: 40px;
+}
+
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+html::-webkit-scrollbar-thumb{
+    border-radius: 10px;
+}
+html::-webkit-scrollbar{
+    width: 10px;
+}
+
+  /* navsection */
+
+#navbar{
+    background: transparent;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.navbar-brand{
+    color: black;
+    font-weight: normal;
+}
+.navbar-brand:hover{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+
+.navbar-nav{
+    margin-left: 400px;
+}
+.nav-item .nav-link{
+    color: black;
+    margin-left: 20px;
+    font-weight: normal;
+    transition: 0.5s;
+}
+.nav-item .nav-link:hover {
+    background-color: rgb(204, 208, 186);
+    color: white;
+    border-radius: 5px;
+}
+.nav-btn{
+    border-radius: 5px;
+    margin-left: 20px;
+    padding: 5px 10px 5px 10px;
+    font-size: 13px;
+}
+
+/* article-card */
+#article-card{
+    padding: 55px;
+    margin-bottom: 50px; 
+    margin-top:-50px ;
+}
+.container2 .card-row{
+    margin-left:-40px;
+}
+.container .heading2{
+    font-weight: 600;
+    margin-left: -25px;
+    margin-bottom: 40px;
+}
+.container2{
+    margin-left: 10px;
+}
+.col .card{
+    border: 0px solid white;
+}
+.card .card-body{
+    margin-left: -15px;
+}
+.card-body .card-text{
+    color: var(--text-color)
+}
+
+/* footer */
+.footer {
+    background: white;
+    margin-top: -100px;
+}
+ .footer i{
+    color: var(--text-color);
+    margin-top: 80px;
+ }
